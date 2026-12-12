@@ -30,7 +30,6 @@ const postReview = (orderNum, message, name, rating, date) => {
     error,
     method: "POST",
     headers: {
-      "Access-Control-Allow-Origin": "*",
       "Content-Type": "application/json", // this shows the expected content type
     },
     body: {

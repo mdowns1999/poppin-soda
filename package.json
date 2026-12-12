@@ -2,7 +2,7 @@
   "name": "poppin-soda-app",
   "private": true,
   "homepage": "https://mdowns1999.github.io/poppin-soda",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "type": "module",
   "scripts": {
     "dev": "vite",
